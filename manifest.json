@@ -1,0 +1,20 @@
+{
+  "id": "t1",
+  "fps": 8,
+  "frameCount": 155,
+  "framePattern": "frames/f{n}.jpg",
+  "frameDigits": 3,
+  "firstFrameNumber": 1,
+  "width": 360,
+  "height": 640,
+  "music": "music.mp3",
+  "durationSeconds": 19.4,
+  "defaultCaption": "Kèo chiếm spotlight của cô dâu",
+  "sections": [
+    { "start": 0.0, "end": 4.8, "outfit": 0 },
+    { "start": 4.8, "end": 7.1, "outfit": 1 },
+    { "start": 7.1, "end": 9.1, "outfit": 0 },
+    { "start": 9.1, "end": 13.6, "outfit": 2 },
+    { "start": 13.6, "end": 19.4, "outfit": 0 }
+  ]
+}
